@@ -1,5 +1,62 @@
 [
  {
+  "file": "ep50_2026-11-28_saturday-service.mp3",
+  "ep": 50,
+  "host": "release",
+  "src_video": "2026-11-28_1922127502086607",
+  "title": "Take Authority Over Every Problem in Jesus' Name (Ephesians 6:10-18) | Pastor Jesse Rich",
+  "pub": "Sat, 28 Nov 2026 10:30:48 -0500",
+  "desc": "Pastor Jesse Rich starts in Ephesians 6 with the armor of God and the sword of the Spirit. He then shows how Jesus answered every temptation in Matthew 4 by saying \"It is written.\" He teaches believers to take authority over problems in Jesus' name instead of spending their time wondering why things happen. He shares stories of a grandmother who lost her savings, a lost credit card, and Kenneth Hagin speaking strength over his body. He closes with an invitation to receive Jesus as Lord and a prayer for salvation.",
+  "service": "Saturday Service",
+  "service_date": "2026-11-28",
+  "topic": "Take Authority Over Every Problem in Jesus' Name",
+  "scriptures": [
+   "Ephesians 6:10-18",
+   "Matthew 4:1-11",
+   "James 4:7",
+   "Philippians 4:13",
+   "Romans 10:9-10"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Opening and Ephesians 6"
+   },
+   {
+    "t": 92,
+    "label": "Jesus Says It Is Written"
+   },
+   {
+    "t": 229,
+    "label": "Take Authority Over Problems"
+   },
+   {
+    "t": 479,
+    "label": "Grandma Lost Her Savings"
+   },
+   {
+    "t": 690,
+    "label": "Stand Against the Devil"
+   },
+   {
+    "t": 837,
+    "label": "The Lost Credit Card"
+   },
+   {
+    "t": 1264,
+    "label": "Hagin Speaks Strength"
+   },
+   {
+    "t": 1434,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep50_2026-11-28_saturday-service.vtt",
+  "duration_s": 1685.906,
+  "fb_video": "1922127502086607",
+  "yt_video": null
+ },
+ {
   "file": "ep49_2026-11-27_friday-service.mp3",
   "ep": 49,
   "host": "release",
