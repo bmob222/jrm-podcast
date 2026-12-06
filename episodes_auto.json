@@ -1,5 +1,65 @@
 [
  {
+  "file": "ep53_2026-12-06_sunday-service.mp3",
+  "ep": 53,
+  "host": "release",
+  "src_video": "2026-12-06_974879365487664",
+  "title": "Confess Jesus as Lord and Share Him (Romans 10:9-13) | Pastor Jesse Rich",
+  "pub": "Sun, 06 Dec 2026 09:51:14 -0500",
+  "desc": "Pastor Jesse teaches from Romans 10 that salvation comes by believing in the heart and confessing Jesus as Lord with the mouth. He explains that good works and church membership can't make anyone right with God, and he shares how he was taught otherwise growing up. He encourages believers to pray for people, share scriptures, and not be ashamed to speak about Jesus. He also reminds us that the Holy Spirit gives us what to say. The service closes with a simple prayer to receive Jesus as Lord and Savior.",
+  "service": "Sunday Service",
+  "service_date": "2026-12-06",
+  "topic": "Confess Jesus as Lord and Share Him",
+  "scriptures": [
+   "Romans 10:9-13",
+   "Ephesians 2:8-9",
+   "Philippians 2:9-11",
+   "Luke 10:19-20"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Giving as the Spirit leads"
+   },
+   {
+    "t": 63,
+    "label": "Romans 10: confess Jesus"
+   },
+   {
+    "t": 337,
+    "label": "Saved by grace, not works"
+   },
+   {
+    "t": 588,
+    "label": "Narrow way and rejecting Jesus"
+   },
+   {
+    "t": 714,
+    "label": "Sharing Jesus with others"
+   },
+   {
+    "t": 925,
+    "label": "A witnessing story"
+   },
+   {
+    "t": 1246,
+    "label": "Every tongue confesses Jesus"
+   },
+   {
+    "t": 1366,
+    "label": "Your name in heaven"
+   },
+   {
+    "t": 1624,
+    "label": "Prayer to receive Jesus"
+   }
+  ],
+  "transcript": "transcripts/ep53_2026-12-06_sunday-service.vtt",
+  "duration_s": 1805.766,
+  "fb_video": "974879365487664",
+  "yt_video": null
+ },
+ {
   "file": "ep52_2026-12-01_tuesday-service.mp3",
   "ep": 52,
   "host": "release",
