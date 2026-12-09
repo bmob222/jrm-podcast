@@ -6,7 +6,7 @@
     <atom:link href="https://bmob222.github.io/jrm-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>© Jesse Rich Ministries</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 12:47:17 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:49:47 -0500</lastBuildDate>
     <description>No-compromise, faith-building teaching from Pastor Jesse Rich to help you live the victorious, abundant life Jesus promised. Each episode takes you straight to the Word of God on faith, divine healing, biblical prosperity, and total victory over fear, doubt, and discouragement. Whether you're facing a mountain or believing for a breakthrough, Pastor Jesse will stir your faith to take God at His Word — and expect Him to move.
 
 Worship with us in person: Sundays 9:30 AM &amp; Tuesdays 7:00 PM at the Residence Inn, 942 Main Street, Downtown Hartford, CT. For more messages and to partner with this ministry, visit JesseRichMinistries.com. Jesse Rich Ministries is a 501(c)(3) nonprofit.</description>
@@ -33,6 +33,37 @@ Worship with us in person: Sundays 9:30 AM &amp; Tuesdays 7:00 PM at the Residen
     <podcast:locked owner="customerservice@enemiesbynature.com">yes</podcast:locked>
     <podcast:funding url="https://jesserichministries.com/donation.htm">Support Jesse Rich Ministries</podcast:funding>
     <podcast:person role="host" href="https://jesserichministries.com">Pastor Jesse Rich</podcast:person>
+    <item>
+      <title>By His Stripes: Healing Is Your Choice (1 Peter 2:24) | Pastor Jesse Rich</title>
+      <itunes:title>By His Stripes: Healing Is Your Choice (1 Peter 2:24)</itunes:title>
+      <link>https://jesserichministries.com</link>
+      <description>Tuesday Service · December 8, 2026 · Hartford, CT
+
+Pastor Jesse Rich opens in 1 Peter 2:24 and 3 John 2 and teaches that healing is already purchased, so believers can take authority over sickness and thank God for it instead of waiting. He shares how those words changed his life after he grew up sick. He points to Deuteronomy 30:19 and shows that receiving healing and receiving salvation are both choices we make with our mouths. He explains why we keep speaking God's Word with boldness and don't waver, and he encourages us to speak to our mountains in Jesus' name, as Mark 11:23 says. The message closes with a clear invitation to receive Jesus as Lord from Romans 10.
+
+Full sermons on YouTube: https://www.youtube.com/playlist?list=PLOaiQv0ktN3A
+Support this ministry: https://jesserichministries.com/donation.htm
+
+Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at JesseRichMinistries.com.</description>
+      <content:encoded><![CDATA[<p><strong>Tuesday Service · December 8, 2026 · Hartford, CT</strong></p><p>Pastor Jesse Rich opens in 1 Peter 2:24 and 3 John 2 and teaches that healing is already purchased, so believers can take authority over sickness and thank God for it instead of waiting. He shares how those words changed his life after he grew up sick. He points to Deuteronomy 30:19 and shows that receiving healing and receiving salvation are both choices we make with our mouths. He explains why we keep speaking God's Word with boldness and don't waver, and he encourages us to speak to our mountains in Jesus' name, as Mark 11:23 says. The message closes with a clear invitation to receive Jesus as Lord from Romans 10.</p><p>Scriptures: 1 Peter 2:24, 3 John 2, Deuteronomy 30:19, Mark 11:23, Romans 10:9-13</p><p>Full sermons on YouTube: <a href="https://www.youtube.com/playlist?list=PLOaiQv0ktN3A">https://www.youtube.com/playlist?list=PLOaiQv0ktN3A</a></p><p>Support this ministry: <a href="https://jesserichministries.com/donation.htm">https://jesserichministries.com/donation.htm</a></p><p>Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at <a href="https://jesserichministries.com">JesseRichMinistries.com</a>.</p>]]></content:encoded>
+      <itunes:summary>Tuesday Service · December 8, 2026 · Hartford, CT
+
+Pastor Jesse Rich opens in 1 Peter 2:24 and 3 John 2 and teaches that healing is already purchased, so believers can take authority over sickness and thank God for it instead of waiting. He shares how those words changed his life after he grew up sick. He points to Deuteronomy 30:19 and shows that receiving healing and receiving salvation are both choices we make with our mouths. He explains why we keep speaking God's Word with boldness and don't waver, and he encourages us to speak to our mountains in Jesus' name, as Mark 11:23 says. The message closes with a clear invitation to receive Jesus as Lord from Romans 10.
+
+Full sermons on YouTube: https://www.youtube.com/playlist?list=PLOaiQv0ktN3A
+Support this ministry: https://jesserichministries.com/donation.htm
+
+Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at JesseRichMinistries.com.</itunes:summary>
+      <itunes:author>Pastor Jesse Rich</itunes:author>
+      <enclosure url="https://github.com/bmob222/jrm-podcast/releases/download/audio/ep54_2026-12-08_tuesday-service.mp3" length="26883054" type="audio/mpeg"/>
+      <guid isPermaLink="false">jrm-ep54_2026-12-08_tuesday-service.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 19:06:42 -0500</pubDate>
+      <itunes:duration>00:37:06</itunes:duration>
+      <itunes:episode>54</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://bmob222.github.io/jrm-podcast/transcripts/ep54_2026-12-08_tuesday-service.vtt" type="text/vtt" language="en"/>
+    </item>
     <item>
       <title>Confess Jesus as Lord and Share Him (Romans 10:9-13) | Pastor Jesse Rich</title>
       <itunes:title>Confess Jesus as Lord and Share Him (Romans 10:9-13)</itunes:title>
