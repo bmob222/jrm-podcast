@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep55_2026-12-13_sunday-service.mp3",
+  "ep": 55,
+  "host": "release",
+  "src_video": "2026-12-13_1560697079222465",
+  "title": "Abraham's Blessing Belongs to the Believer (Galatians 3:13-14) | Pastor Jesse Rich",
+  "pub": "Sun, 13 Dec 2026 09:47:53 -0500",
+  "desc": "Pastor Jesse teaches from Galatians 3 that Christ redeemed believers from the curse so the blessing of Abraham now belongs to the church. He shows how to claim the promises of the new covenant by decreeing what God's Word says about health, protection and provision. He explains the spirit of faith from 2 Corinthians 4:13 and why believers speak what the Word says, not what they see. He shares how he learned to put the Bible into action after he was born again. He closes with an invitation to receive Jesus as Lord and a prayer for everyone watching.",
+  "service": "Sunday Service",
+  "service_date": "2026-12-13",
+  "topic": "Abraham's Blessing Belongs to the Believer",
+  "scriptures": [
+   "Galatians 3:13-14",
+   "3 John 2",
+   "2 Corinthians 4:13",
+   "Psalm 91",
+   "Romans 10:9"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Redeemed From the Curse"
+   },
+   {
+    "t": 100,
+    "label": "Abraham's Blessing Is Yours"
+   },
+   {
+    "t": 270,
+    "label": "Decree Your Covenant"
+   },
+   {
+    "t": 430,
+    "label": "Divine Protection"
+   },
+   {
+    "t": 1050,
+    "label": "The Spirit of Faith"
+   },
+   {
+    "t": 1130,
+    "label": "Words Frame Your World"
+   },
+   {
+    "t": 1320,
+    "label": "Blessed to Be a Blessing"
+   },
+   {
+    "t": 1790,
+    "label": "Invest in Your Library"
+   },
+   {
+    "t": 2355,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep55_2026-12-13_sunday-service.vtt",
+  "duration_s": 2655.518,
+  "fb_video": "1560697079222465",
+  "yt_video": null
+ },
+ {
   "file": "ep54_2026-12-08_tuesday-service.mp3",
   "ep": 54,
   "host": "release",
