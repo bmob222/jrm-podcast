@@ -1,5 +1,67 @@
 [
  {
+  "file": "ep57_2026-12-21_monday-service.mp3",
+  "ep": 57,
+  "host": "release",
+  "src_video": "2026-12-21_2054330295243094",
+  "title": "Defend Yourself With the Written Word (3 John 2) | Pastor Jesse Rich",
+  "pub": "Mon, 21 Dec 2026 10:31:33 -0500",
+  "desc": "Pastor Jesse opens in 3 John 2, showing that God's will is for believers to prosper and be in health. He then follows Jesus' example in Matthew 4, where Jesus answered the devil with \"it is written.\" He teaches how to pray the prayer of faith from Mark 11 and John 16, and how to stand against doubt and wavering from James 1. He shares his own story of being sick for years and the day he heard Mark 11:23 and Luke 13:16 and learned that Satan, not God, was the one binding people. The message closes with an invitation to receive Jesus as Lord from Romans 10 and a prayer.",
+  "service": "Monday Service",
+  "service_date": "2026-12-21",
+  "topic": "Defend Yourself With the Written Word",
+  "scriptures": [
+   "3 John 2",
+   "Matthew 4:4",
+   "Mark 11:23-24",
+   "James 1:6",
+   "Luke 13:16",
+   "Romans 10:9-10"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "3 John 2: Prosper and Health"
+   },
+   {
+    "t": 160,
+    "label": "Resisting the Devil"
+   },
+   {
+    "t": 331,
+    "label": "Mary Chose the Word"
+   },
+   {
+    "t": 576,
+    "label": "Praying in Jesus' Name"
+   },
+   {
+    "t": 750,
+    "label": "Ask Without Wavering"
+   },
+   {
+    "t": 1424,
+    "label": "Mark 11:23 Testimony"
+   },
+   {
+    "t": 2036,
+    "label": "Speak the Word"
+   },
+   {
+    "t": 2642,
+    "label": "Woman Bound 18 Years"
+   },
+   {
+    "t": 3539,
+    "label": "Salvation Prayer"
+   }
+  ],
+  "transcript": "transcripts/ep57_2026-12-21_monday-service.vtt",
+  "duration_s": 3744.764,
+  "fb_video": "2054330295243094",
+  "yt_video": null
+ },
+ {
   "file": "ep56_2026-12-15_tuesday-service.mp3",
   "ep": 56,
   "host": "release",
