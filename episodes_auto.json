@@ -1,5 +1,67 @@
 [
  {
+  "file": "ep58_2026-12-21_monday-service.mp3",
+  "ep": 58,
+  "host": "release",
+  "src_video": "2026-12-21_1172345055413286",
+  "title": "God's Word Never Fails: Believe and Receive (Mark 11:23) | Pastor Jesse Rich",
+  "pub": "Mon, 21 Dec 2026 19:01:09 -0500",
+  "desc": "Pastor Jesse walks through the promises of God, from 1 Kings 8 and 2 Corinthians 1:20 to Jesus' words on mountain-moving faith in Matthew, Mark and Luke. He teaches that God's Word never fails and that faith has to be built on scripture you know, believe and speak. He shares how he memorized Mark 11:23-24 on index cards after getting saved, and a jail ministry story where he prayed Mark 11:24 with men in need. He also teaches on agreeing in prayer from Matthew 18:19, the prayer of faith in James 5, and releasing your faith when you say amen. The message closes with an invitation to receive Jesus as Lord.",
+  "service": "Monday Service",
+  "service_date": "2026-12-21",
+  "topic": "God's Word Never Fails: Believe and Receive",
+  "scriptures": [
+   "Mark 11:23",
+   "Mark 11:24",
+   "Matthew 18:19",
+   "2 Corinthians 1:20",
+   "James 5:14-15",
+   "3 John 2"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Promises of God"
+   },
+   {
+    "t": 65,
+    "label": "Mountain-moving scriptures"
+   },
+   {
+    "t": 186,
+    "label": "Memorizing the Word"
+   },
+   {
+    "t": 276,
+    "label": "God's Word never fails"
+   },
+   {
+    "t": 679,
+    "label": "Speak to your mountain"
+   },
+   {
+    "t": 1145,
+    "label": "Sick, poor, and saved"
+   },
+   {
+    "t": 1605,
+    "label": "Jail ministry testimony"
+   },
+   {
+    "t": 3220,
+    "label": "Agreeing in prayer"
+   },
+   {
+    "t": 3975,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep58_2026-12-21_monday-service.vtt",
+  "duration_s": 4194.213,
+  "fb_video": "1172345055413286",
+  "yt_video": null
+ },
+ {
   "file": "ep57_2026-12-21_monday-service.mp3",
   "ep": 57,
   "host": "release",
