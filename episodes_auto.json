@@ -1,5 +1,71 @@
 [
  {
+  "file": "ep59_2026-12-22_tuesday-service.mp3",
+  "ep": 59,
+  "host": "release",
+  "src_video": "2026-12-22_1958945438821260",
+  "title": "It Is Written: Answer Doubt With Scripture (Mark 11:23) | Pastor Jesse Rich",
+  "pub": "Tue, 22 Dec 2026 18:57:58 -0500",
+  "desc": "Pastor Jesse Rich begins with Jesus' words on speaking to the mountain in Matthew 17, Matthew 21 and Mark 11. He then shows from Matthew 4 how Jesus answered every temptation by saying \"it is written,\" and he encourages believers to train themselves to answer thoughts of doubt, worry and stress with scripture. Using 1 John 5 and James 1, he explains that real confidence in prayer comes from knowing God's will in His Word, and that wondering and wavering keep us from receiving. He shares how he personalized scriptures and kept reading the Word aloud until his doubt left. The service closes with an invitation to receive Jesus as Lord and Savior.",
+  "service": "Tuesday Service",
+  "service_date": "2026-12-22",
+  "topic": "It Is Written: Answer Doubt With Scripture",
+  "scriptures": [
+   "Mark 11:23",
+   "Matthew 4:4",
+   "Matthew 17:20",
+   "1 John 5:14-15",
+   "James 1:5-7",
+   "Romans 10:9-13"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Scriptures on Our Authority"
+   },
+   {
+    "t": 192,
+    "label": "Jesus Says It Is Written"
+   },
+   {
+    "t": 500,
+    "label": "Doubt Blocks Receiving"
+   },
+   {
+    "t": 686,
+    "label": "Confidence in 1 John 5"
+   },
+   {
+    "t": 786,
+    "label": "Wavering in James 1"
+   },
+   {
+    "t": 1105,
+    "label": "Claim What Belongs to You"
+   },
+   {
+    "t": 1360,
+    "label": "Prayer of Faith"
+   },
+   {
+    "t": 1881,
+    "label": "Stay Prayed Up"
+   },
+   {
+    "t": 2075,
+    "label": "Keep Saying the Word"
+   },
+   {
+    "t": 2173,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep59_2026-12-22_tuesday-service.vtt",
+  "duration_s": 2325.918,
+  "fb_video": "1958945438821260",
+  "yt_video": null
+ },
+ {
   "file": "ep58_2026-12-21_monday-service.mp3",
   "ep": 58,
   "host": "release",
