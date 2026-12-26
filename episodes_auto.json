@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep62_2026-12-26_saturday-service.mp3",
+  "ep": 62,
+  "host": "release",
+  "src_video": "2026-12-26_1113384258383372",
+  "title": "Righteous in Christ: Decree It, Keep Getting Up (2 Corinthians 5:17-21) | Pastor Jesse Rich",
+  "pub": "Sat, 26 Dec 2026 10:35:30 -0500",
+  "desc": "Pastor Jesse Rich opens in 2 Corinthians 5 and Colossians to show that when you receive Jesus as Lord, God sees you new, righteous and flawless. He explains why giving things up or doing good works can't make anyone right with God, because salvation rests on Jesus alone. He teaches believers to pray over their food, feed their faith with Scripture, and decree what God's Word says about them. He also shares funny stories from his own ministry, along with accounts of people who fell and got back up. The message closes with an invitation to receive Jesus and a prayer for everyone watching.",
+  "service": "Saturday Service",
+  "service_date": "2026-12-26",
+  "topic": "Righteous in Christ: Decree It, Keep Getting Up",
+  "scriptures": [
+   "2 Corinthians 5:17-21",
+   "Colossians 2:13",
+   "1 Timothy 4:1-5",
+   "Romans 10:6-10",
+   "1 Samuel 30"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "New Creation in Christ"
+   },
+   {
+    "t": 137,
+    "label": "All Sins Forgiven"
+   },
+   {
+    "t": 406,
+    "label": "Works Don't Make You Righteous"
+   },
+   {
+    "t": 724,
+    "label": "Praying Over Your Food"
+   },
+   {
+    "t": 931,
+    "label": "Feed Your Faith"
+   },
+   {
+    "t": 1339,
+    "label": "The Righteous Speak"
+   },
+   {
+    "t": 1519,
+    "label": "Greater Is He In You"
+   },
+   {
+    "t": 2020,
+    "label": "Get Up and Keep Going"
+   },
+   {
+    "t": 3079,
+    "label": "Prayer to Receive Jesus"
+   }
+  ],
+  "transcript": "transcripts/ep62_2026-12-26_saturday-service.vtt",
+  "duration_s": 3315.611,
+  "fb_video": "1113384258383372",
+  "yt_video": null
+ },
+ {
   "file": "ep61_2026-12-25_friday-service.mp3",
   "ep": 61,
   "host": "release",
