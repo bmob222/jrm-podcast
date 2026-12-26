@@ -1,5 +1,67 @@
 [
  {
+  "file": "ep61_2026-12-25_friday-service.mp3",
+  "ep": 61,
+  "host": "release",
+  "src_video": "2026-12-25_1103748059396568",
+  "title": "Your Dominion: Speak the Word of Faith (3 John 2) | Pastor Jesse Rich",
+  "pub": "Fri, 25 Dec 2026 19:01:04 -0500",
+  "desc": "Pastor Jesse Rich opens in 3 John 2 and shows that God wants His children to prosper and be in health. He explains that Satan comes to steal, kill and destroy, and that God gave mankind dominion on the earth in Genesis 1. He teaches believers to answer doubt and fear by speaking God's Word and praying in tongues. Along the way he shares stories of being led by the Spirit, a blind eye healed in Tulsa, and his own struggle to be sure of his salvation. The service closes with Romans 10:9-10 and a prayer to receive Jesus.",
+  "service": "Friday Service",
+  "service_date": "2026-12-25",
+  "topic": "Your Dominion: Speak the Word of Faith",
+  "scriptures": [
+   "3 John 2",
+   "John 10:10",
+   "Genesis 1:26",
+   "1 Peter 5:8",
+   "Psalm 91",
+   "Romans 10:9-10"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "3 John 2: God Wants You Well"
+   },
+   {
+    "t": 93,
+    "label": "The Thief Comes to Steal"
+   },
+   {
+    "t": 372,
+    "label": "Man's Dominion in Genesis"
+   },
+   {
+    "t": 465,
+    "label": "Angels Hearken to the Word"
+   },
+   {
+    "t": 1233,
+    "label": "Praying in Tongues"
+   },
+   {
+    "t": 1711,
+    "label": "Pray the Word Scripturally"
+   },
+   {
+    "t": 2132,
+    "label": "Speak to Your Body"
+   },
+   {
+    "t": 2587,
+    "label": "Salvation by Faith"
+   },
+   {
+    "t": 4046,
+    "label": "Prayer to Receive Jesus"
+   }
+  ],
+  "transcript": "transcripts/ep61_2026-12-25_friday-service.vtt",
+  "duration_s": 4303.745,
+  "fb_video": "1103748059396568",
+  "yt_video": null
+ },
+ {
   "file": "ep60_2026-12-23_wednesday-service.mp3",
   "ep": 60,
   "host": "release",
