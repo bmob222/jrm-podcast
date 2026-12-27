@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep63_2026-12-26_saturday-service.mp3",
+  "ep": 63,
+  "host": "release",
+  "src_video": "2026-12-26_2636697693521347",
+  "title": "Speak to Your Mountain: It Is Written (Mark 11:23) | Pastor Jesse Rich",
+  "pub": "Sat, 26 Dec 2026 18:57:48 -0500",
+  "desc": "Pastor Jesse Rich teaches from Matthew 17, Matthew 4, Ephesians 6 and Mark 11 on using the authority God has given every believer. He shows how Jesus answered Satan with \"it is written\" and how we can speak the Word to problems, sickness and troubling thoughts right away. He encourages feeding your faith daily by hearing and reading scripture and praying in tongues, and he personalizes Mark 11:23 with his own name. He shares stories of people who stood on God's Word for years, and the service closes with a prayer to receive Jesus as Lord.",
+  "service": "Saturday Service",
+  "service_date": "2026-12-26",
+  "topic": "Speak to Your Mountain: It Is Written",
+  "scriptures": [
+   "Mark 11:23",
+   "Matthew 17:20",
+   "Matthew 4:4",
+   "Ephesians 6:17",
+   "Mark 4:39"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Matthew 17: Speak to Mountains"
+   },
+   {
+    "t": 100,
+    "label": "Feed Your Faith Daily"
+   },
+   {
+    "t": 200,
+    "label": "Weapons of Our Warfare"
+   },
+   {
+    "t": 397,
+    "label": "Jesus Says It's Written"
+   },
+   {
+    "t": 891,
+    "label": "Be a Doer of the Word"
+   },
+   {
+    "t": 1004,
+    "label": "Mark 11:23 With Your Name"
+   },
+   {
+    "t": 1956,
+    "label": "Jesus Speaks to the Storm"
+   },
+   {
+    "t": 2724,
+    "label": "Standing on the Word"
+   },
+   {
+    "t": 3141,
+    "label": "Prayer to Receive Jesus"
+   }
+  ],
+  "transcript": "transcripts/ep63_2026-12-26_saturday-service.vtt",
+  "duration_s": 3387.413,
+  "fb_video": "2636697693521347",
+  "yt_video": null
+ },
+ {
   "file": "ep62_2026-12-26_saturday-service.mp3",
   "ep": 62,
   "host": "release",
