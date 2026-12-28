@@ -1,5 +1,67 @@
 [
  {
+  "file": "ep64_2026-12-27_sunday-service.mp3",
+  "ep": 64,
+  "host": "release",
+  "src_video": "2026-12-27_1852841009345828",
+  "title": "Use the Word Against Satan, Not Wondering (Matthew 4:1-11) | Pastor Jesse Rich",
+  "pub": "Sun, 27 Dec 2026 18:58:39 -0500",
+  "desc": "Pastor Jesse Rich shows from Proverbs 4 and Matthew 4 why we read the Bible every day and how Jesus answered Satan with \"it is written.\" He explains that Satan is the thief of John 10:10, and that believers who don't know their authority end up blaming God. Jesse shares a story of divine protection after a car accident, and a Bible school story of wondering why his rent wasn't paid until James 1 showed him that wondering is wavering. He teaches us to speak to Satan and take authority over our finances, and closes with a prayer to receive Jesus.",
+  "service": "Sunday Service",
+  "service_date": "2026-12-27",
+  "topic": "Use the Word Against Satan, Not Wondering",
+  "scriptures": [
+   "Matthew 4:1-11",
+   "Proverbs 4:20-22",
+   "John 10:10",
+   "James 1:5-8",
+   "Matthew 18:18",
+   "Matthew 21:22"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Why Read the Bible"
+   },
+   {
+    "t": 66,
+    "label": "Jesus Tempted in Wilderness"
+   },
+   {
+    "t": 198,
+    "label": "Know Your Enemy"
+   },
+   {
+    "t": 312,
+    "label": "Use Your Authority"
+   },
+   {
+    "t": 778,
+    "label": "Quote It Until Satan Leaves"
+   },
+   {
+    "t": 866,
+    "label": "Protected in the Car Accident"
+   },
+   {
+    "t": 1402,
+    "label": "Agreeing in Prayer"
+   },
+   {
+    "t": 1539,
+    "label": "Bible School Rent Story"
+   },
+   {
+    "t": 2533,
+    "label": "Receive Jesus Prayer"
+   }
+  ],
+  "transcript": "transcripts/ep64_2026-12-27_sunday-service.vtt",
+  "duration_s": 2717.323,
+  "fb_video": "1852841009345828",
+  "yt_video": null
+ },
+ {
   "file": "ep63_2026-12-26_saturday-service.mp3",
   "ep": 63,
   "host": "release",
