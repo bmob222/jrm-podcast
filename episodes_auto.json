@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep65_2026-12-28_monday-service.mp3",
+  "ep": 65,
+  "host": "release",
+  "src_video": "2026-12-28_3217755645254933",
+  "title": "Speak to Your Mountain Like Jesus Did (Mark 4:35-41) | Pastor Jesse Rich",
+  "pub": "Mon, 28 Dec 2026 18:59:48 -0500",
+  "desc": "Pastor Jesse Rich teaches from Jesus calming the storm in Mark 4 and shows how Jesus used the authority of his words. He explains that problems are mountains, and that believers are meant to speak to them with Scripture such as Mark 11:23 and Isaiah 54:17. He encourages listeners to take authority at the first sign of trouble and to speak God's promises over their health, finances and mind. He also talks about following God's plan instead of making our own, the gift of speaking in tongues, and confessing Jesus as Lord. The service closes with Romans 10:9-13 and a prayer for anyone who wants to receive Jesus.",
+  "service": "Monday Service",
+  "service_date": "2026-12-28",
+  "topic": "Speak to Your Mountain Like Jesus Did",
+  "scriptures": [
+   "Mark 4:35-41",
+   "Mark 11:23",
+   "Isaiah 54:17",
+   "Romans 4:17",
+   "Mark 11:24"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Jesus Calms the Storm"
+   },
+   {
+    "t": 100,
+    "label": "Decree Before You Go"
+   },
+   {
+    "t": 166,
+    "label": "Authority Over Problems"
+   },
+   {
+    "t": 400,
+    "label": "Jesus Speaks Immediately"
+   },
+   {
+    "t": 820,
+    "label": "Mark 11:23 In Practice"
+   },
+   {
+    "t": 923,
+    "label": "Abraham Calls Things"
+   },
+   {
+    "t": 1089,
+    "label": "Ishmael and God's Plan"
+   },
+   {
+    "t": 1286,
+    "label": "Tongues and Confession"
+   },
+   {
+    "t": 1801,
+    "label": "Train Your Mouth"
+   }
+  ],
+  "transcript": "transcripts/ep65_2026-12-28_monday-service.vtt",
+  "duration_s": 2088.306,
+  "fb_video": "3217755645254933",
+  "yt_video": null
+ },
+ {
   "file": "ep64_2026-12-27_sunday-service.mp3",
   "ep": 64,
   "host": "release",
