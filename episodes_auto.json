@@ -1,5 +1,63 @@
 [
  {
+  "file": "ep66_2026-12-29_tuesday-service.mp3",
+  "ep": 66,
+  "host": "release",
+  "src_video": "2026-12-29_1165728722911803",
+  "title": "Speak to Your Mountain With Your Covenant (Mark 11:23) | Pastor Jesse Rich",
+  "pub": "Tue, 29 Dec 2026 18:56:26 -0500",
+  "desc": "Pastor Jesse walks through the mountain-moving scriptures in Matthew, Mark and Luke. He shows that Jesus told us to speak to our problems instead of only talking to God about them. He teaches that believers have a covenant with God that doesn't rest on their performance, and that it gives them authority to step out in faith, even through fear and mistakes. He covers the prayer of faith in Mark 11:24, and he points to David as someone who came against his battles with covenant words. The service closes with an invitation to receive Jesus as Lord.",
+  "service": "Tuesday Service",
+  "service_date": "2026-12-29",
+  "topic": "Speak to Your Mountain With Your Covenant",
+  "scriptures": [
+   "Mark 11:23",
+   "Mark 11:24",
+   "Matthew 17:20",
+   "Matthew 21:21",
+   "Luke 17:6",
+   "John 14:12"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Mountain-Moving Scriptures"
+   },
+   {
+    "t": 135,
+    "label": "Speak to Your Problems"
+   },
+   {
+    "t": 315,
+    "label": "Your Covenant With God"
+   },
+   {
+    "t": 724,
+    "label": "The Prayer of Faith"
+   },
+   {
+    "t": 1573,
+    "label": "Cry Out to Jesus"
+   },
+   {
+    "t": 2087,
+    "label": "Step Beyond Your Comfort"
+   },
+   {
+    "t": 2909,
+    "label": "David's Covenant Words"
+   },
+   {
+    "t": 3396,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep66_2026-12-29_tuesday-service.vtt",
+  "duration_s": 3670.017,
+  "fb_video": "1165728722911803",
+  "yt_video": null
+ },
+ {
   "file": "ep65_2026-12-28_monday-service.mp3",
   "ep": 65,
   "host": "release",
