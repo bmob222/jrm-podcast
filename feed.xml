@@ -6,7 +6,7 @@
     <atom:link href="https://bmob222.github.io/jrm-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>© Jesse Rich Ministries</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 22:23:16 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:50 -0500</lastBuildDate>
     <description>No-compromise, faith-building teaching from Pastor Jesse Rich to help you live the victorious, abundant life Jesus promised. Each episode takes you straight to the Word of God on faith, divine healing, biblical prosperity, and total victory over fear, doubt, and discouragement. Whether you're facing a mountain or believing for a breakthrough, Pastor Jesse will stir your faith to take God at His Word — and expect Him to move.
 
 Worship with us in person: Sundays 9:30 AM &amp; Tuesdays 7:00 PM at the Residence Inn, 942 Main Street, Downtown Hartford, CT. For more messages and to partner with this ministry, visit JesseRichMinistries.com. Jesse Rich Ministries is a 501(c)(3) nonprofit.</description>
@@ -33,6 +33,37 @@ Worship with us in person: Sundays 9:30 AM &amp; Tuesdays 7:00 PM at the Residen
     <podcast:locked owner="customerservice@enemiesbynature.com">yes</podcast:locked>
     <podcast:funding url="https://jesserichministries.com/donation.htm">Support Jesse Rich Ministries</podcast:funding>
     <podcast:person role="host" href="https://jesserichministries.com">Pastor Jesse Rich</podcast:person>
+    <item>
+      <title>Pray in Tongues Through Every Problem (Isaiah 53:4-5) | Pastor Jesse Rich</title>
+      <itunes:title>Pray in Tongues Through Every Problem (Isaiah 53:4-5)</itunes:title>
+      <link>https://jesserichministries.com</link>
+      <description>Thursday Service · December 31, 2026
+
+Pastor Jesse opens with the healing scriptures in Isaiah 53, Matthew 8 and 1 Peter 2:24, showing that Jesus bore our sicknesses as well as our sins. He then turns to 3 John 2 to show that God's will is for us to prosper and be in health. He shares how he carried scriptures on index cards and put his own name in the verses when he was unemployed and afraid. He tells a personal testimony about a hotel repair bill and how praying in tongues, based on Jude 20 and Romans 8, helped him through it. He closes by encouraging believers to pray in tongues daily, speak to their problems with the Word, and receive Jesus as Lord.
+
+Full sermons on YouTube: https://www.youtube.com/playlist?list=PLOaiQv0ktN3A
+Support this ministry: https://jesserichministries.com/donation.htm
+
+Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at JesseRichMinistries.com.</description>
+      <content:encoded><![CDATA[<p><strong>Thursday Service · December 31, 2026</strong></p><p>Pastor Jesse opens with the healing scriptures in Isaiah 53, Matthew 8 and 1 Peter 2:24, showing that Jesus bore our sicknesses as well as our sins. He then turns to 3 John 2 to show that God's will is for us to prosper and be in health. He shares how he carried scriptures on index cards and put his own name in the verses when he was unemployed and afraid. He tells a personal testimony about a hotel repair bill and how praying in tongues, based on Jude 20 and Romans 8, helped him through it. He closes by encouraging believers to pray in tongues daily, speak to their problems with the Word, and receive Jesus as Lord.</p><p>Scriptures: Isaiah 53:4-5, 1 Peter 2:24, 3 John 2, Jude 20, Romans 8:26</p><p>Full sermons on YouTube: <a href="https://www.youtube.com/playlist?list=PLOaiQv0ktN3A">https://www.youtube.com/playlist?list=PLOaiQv0ktN3A</a></p><p>Support this ministry: <a href="https://jesserichministries.com/donation.htm">https://jesserichministries.com/donation.htm</a></p><p>Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at <a href="https://jesserichministries.com">JesseRichMinistries.com</a>.</p>]]></content:encoded>
+      <itunes:summary>Thursday Service · December 31, 2026
+
+Pastor Jesse opens with the healing scriptures in Isaiah 53, Matthew 8 and 1 Peter 2:24, showing that Jesus bore our sicknesses as well as our sins. He then turns to 3 John 2 to show that God's will is for us to prosper and be in health. He shares how he carried scriptures on index cards and put his own name in the verses when he was unemployed and afraid. He tells a personal testimony about a hotel repair bill and how praying in tongues, based on Jude 20 and Romans 8, helped him through it. He closes by encouraging believers to pray in tongues daily, speak to their problems with the Word, and receive Jesus as Lord.
+
+Full sermons on YouTube: https://www.youtube.com/playlist?list=PLOaiQv0ktN3A
+Support this ministry: https://jesserichministries.com/donation.htm
+
+Worship with us — Sundays 9:30 AM &amp; Tuesdays 7:00 PM in Hartford, CT. More at JesseRichMinistries.com.</itunes:summary>
+      <itunes:author>Pastor Jesse Rich</itunes:author>
+      <enclosure url="https://github.com/bmob222/jrm-podcast/releases/download/audio/ep68_2026-12-31_thursday-service.mp3" length="24444270" type="audio/mpeg"/>
+      <guid isPermaLink="false">jrm-ep68_2026-12-31_thursday-service.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 10:41:08 -0500</pubDate>
+      <itunes:duration>00:33:43</itunes:duration>
+      <itunes:episode>68</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://bmob222.github.io/jrm-podcast/transcripts/ep68_2026-12-31_thursday-service.vtt" type="text/vtt" language="en"/>
+    </item>
     <item>
       <title>Pray in Tongues: Built Up and Led by the Spirit (Acts 1:8) | Pastor Jesse Rich</title>
       <itunes:title>Pray in Tongues: Built Up and Led by the Spirit (Acts 1:8)</itunes:title>
