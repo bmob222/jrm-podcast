@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep70_2027-01-01_friday-service.mp3",
+  "ep": 70,
+  "host": "release",
+  "src_video": "2027-01-01_1192468026532765",
+  "title": "Pray in Tongues: Build Up Your Spirit (3 John 2) | Pastor Jesse Rich",
+  "pub": "Fri, 01 Jan 2027 10:26:06 -0500",
+  "desc": "Pastor Jesse starts in 3 John 2 with God's wish that we prosper and be in health. He shows from Galatians 3 and Deuteronomy 28 that believers are Abraham's seed and have a covenant to claim with their words. He then teaches why praying in tongues matters, using Jude 20, Romans 8, and 1 Corinthians 14. Praying in tongues builds you up, helps you pray God's will, and opens the way to the gifts of the Spirit. He closes by leading a prayer to be baptized in the Holy Spirit.",
+  "service": "Friday Service",
+  "service_date": "2027-01-01",
+  "topic": "Pray in Tongues: Build Up Your Spirit",
+  "scriptures": [
+   "3 John 2",
+   "Jude 20",
+   "Romans 8:26",
+   "1 Corinthians 14:14",
+   "Ephesians 3:20"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "3 John 2: Prosper and Health"
+   },
+   {
+    "t": 144,
+    "label": "Abraham's Seed and Covenant"
+   },
+   {
+    "t": 206,
+    "label": "Deuteronomy 28 Blessings"
+   },
+   {
+    "t": 569,
+    "label": "Jude 20: Build Yourself Up"
+   },
+   {
+    "t": 884,
+    "label": "Romans 8: Spirit Helps Us Pray"
+   },
+   {
+    "t": 1134,
+    "label": "1 Corinthians 14 on Tongues"
+   },
+   {
+    "t": 1389,
+    "label": "Gifts of the Spirit"
+   },
+   {
+    "t": 1633,
+    "label": "Led by the Holy Spirit"
+   },
+   {
+    "t": 1867,
+    "label": "Receive the Holy Spirit"
+   }
+  ],
+  "transcript": "transcripts/ep70_2027-01-01_friday-service.vtt",
+  "duration_s": 1962.73,
+  "fb_video": "1192468026532765",
+  "yt_video": null
+ },
+ {
   "file": "ep69_2026-12-31_thursday-service.mp3",
   "ep": 69,
   "host": "release",
