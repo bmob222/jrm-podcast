@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep69_2026-12-31_thursday-service.mp3",
+  "ep": 69,
+  "host": "release",
+  "src_video": "2026-12-31_1864777804788641",
+  "title": "Prosper and Be in Health: Build on the Word (3 John 2) | Pastor Jesse Rich",
+  "pub": "Thu, 31 Dec 2026 18:59:08 -0500",
+  "desc": "Pastor Jesse teaches from 3 John 2 that God wants his people to prosper and be in health, and he ties this to the covenant of Abraham and Christ's redemption. He shows from Philippians 2 and John 16 why we worship with lifted hands and pray to the Father in the name of Jesus. He describes building your life on the Word like a house on a solid foundation, and he explains that a low \"word level\" shows up in doubt and weakness. He encourages praying in tongues, teaching yourself from Scripture every day, and taking authority over pain and negative thoughts in Jesus' name.",
+  "service": "Thursday Service",
+  "service_date": "2026-12-31",
+  "topic": "Prosper and Be in Health: Build on the Word",
+  "scriptures": [
+   "3 John 2",
+   "Galatians 3:13-14",
+   "John 16:23-24",
+   "Philippians 2:9-11",
+   "Matthew 7:24"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "3 John 2 Prosperity"
+   },
+   {
+    "t": 60,
+    "label": "Redeemed From the Curse"
+   },
+   {
+    "t": 141,
+    "label": "Worship and Laying On Hands"
+   },
+   {
+    "t": 242,
+    "label": "The Name of Jesus"
+   },
+   {
+    "t": 565,
+    "label": "Build on God's Word"
+   },
+   {
+    "t": 708,
+    "label": "Low Word Level Warning Signs"
+   },
+   {
+    "t": 903,
+    "label": "Teach Yourself the Word"
+   },
+   {
+    "t": 1150,
+    "label": "Praying in Tongues"
+   },
+   {
+    "t": 1291,
+    "label": "Receiving the Holy Spirit"
+   }
+  ],
+  "transcript": "transcripts/ep69_2026-12-31_thursday-service.vtt",
+  "duration_s": 1398.481,
+  "fb_video": "1864777804788641",
+  "yt_video": null
+ },
+ {
   "file": "ep68_2026-12-31_thursday-service.mp3",
   "ep": 68,
   "host": "release",
