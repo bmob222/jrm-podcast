@@ -1,5 +1,66 @@
 [
  {
+  "file": "ep71_2027-01-01_friday-service.mp3",
+  "ep": 71,
+  "host": "release",
+  "src_video": "2027-01-01_1179010568196111",
+  "title": "Speak to Your Mountain: Use Your Authority (Mark 11:23) | Pastor Jesse Rich",
+  "pub": "Fri, 01 Jan 2027 19:02:46 -0500",
+  "desc": "Pastor Jesse walks through Jesus' teaching on the mountain and the fig tree in Matthew 17, Matthew 21 and Mark 11. He shows that believers have been given authority to speak to problems instead of only talking about them. He points to Caleb, who at 85 still asked for his mountain, as an example of the spirit of faith. He teaches that God is faithful to His Word, that prayer prayed in faith is answered, and that we resist the enemy the way Jesus did, by saying 'it is written.' The service closes with an invitation to receive Jesus as Lord.",
+  "service": "Friday Service",
+  "service_date": "2027-01-01",
+  "topic": "Speak to Your Mountain: Use Your Authority",
+  "scriptures": [
+   "Mark 11:23",
+   "Matthew 17:20",
+   "Matthew 21:22",
+   "Joshua 14:10-12",
+   "Matthew 12:29"
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "label": "Welcome and Matthew 17"
+   },
+   {
+    "t": 105,
+    "label": "The fig tree in Mark 11"
+   },
+   {
+    "t": 168,
+    "label": "Mountains are problems"
+   },
+   {
+    "t": 742,
+    "label": "Caleb asks for his mountain"
+   },
+   {
+    "t": 1117,
+    "label": "Prayer always gets answered"
+   },
+   {
+    "t": 1339,
+    "label": "Speak to it, refuse it"
+   },
+   {
+    "t": 1700,
+    "label": "Confession and angels"
+   },
+   {
+    "t": 2214,
+    "label": "Bind the strong man"
+   },
+   {
+    "t": 3088,
+    "label": "Receive Jesus as Lord"
+   }
+  ],
+  "transcript": "transcripts/ep71_2027-01-01_friday-service.vtt",
+  "duration_s": 3357.162,
+  "fb_video": "1179010568196111",
+  "yt_video": null
+ },
+ {
   "file": "ep70_2027-01-01_friday-service.mp3",
   "ep": 70,
   "host": "release",
